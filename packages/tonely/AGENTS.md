@@ -80,4 +80,4 @@ export const toast = {
 - `createTonely(config?)` for an isolated instance with `{ volume, theme, muted }`.
 - `tonely/react`: `useTonely(options?)`, `TonelyProvider` (`config` prop), `useTonelyContext()`.
 
-Full docs: https://tone-ly.vercel.app/
+Full docs: https://tonely.shadow-coding.com/

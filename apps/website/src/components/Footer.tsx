@@ -65,12 +65,12 @@ export function Footer() {
 
           <div className="flex items-center gap-4 text-slate-400">
             <a
-              href="https://tone-ly.vercel.app/"
+              href="https://tonely.shadow-coding.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1 hover:text-cyan-400 transition"
             >
-              <span>tone-ly.vercel.app</span>
+              <span>tonely.shadow-coding.com</span>
               <ExternalLink className="h-3 w-3" />
             </a>
             <span>•</span>

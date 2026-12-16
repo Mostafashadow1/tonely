@@ -1,7 +1,7 @@
 export const SITE_CONFIG = {
   name: "Tonely",
   legalName: "Tonely Audio System",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://tone-ly.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://tonely.shadow-coding.com",
   defaultTitle: "Tonely — Zero-Asset UI Sound Design for Modern Web",
   titleTemplate: "%s | Tonely",
   description:
