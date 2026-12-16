@@ -16,6 +16,16 @@
   <img src="https://img.shields.io/badge/typescript-strict-blue.svg" alt="TypeScript Strict" />
 </p>
 
+<p align="center">
+  <a href="https://tonely.shadow-coding.com/">
+    <img
+      src="https://raw.githubusercontent.com/Mostafashadow1/tonely/main/packages/tonely/assets/demo.gif"
+      alt="Tonely demo: sound presets, palettes and code examples from the website"
+      width="100%"
+    />
+  </a>
+</p>
+
 ---
 
 ## When to use Tonely
